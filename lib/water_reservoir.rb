@@ -18,6 +18,7 @@ class WaterReservoir
 
   def drain(volume)
     self.current_water_volume -= volume
+    self.current_water_volume = 0 if current_water_volume < 0
   end
 
 end
