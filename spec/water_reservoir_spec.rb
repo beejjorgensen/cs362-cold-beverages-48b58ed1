@@ -28,6 +28,11 @@ describe 'A water reservoir' do
             reservoir.drain(5)
             expect(reservoir.current_water_volume).to eq(5)
         end
+
+        it "cannot drain a specific amount of water if it doesn't have it" do
+            reservoir.drain(5)
+            expect(reservoir.current_water_volume).to eq(0)
+        end
     end
 
 end

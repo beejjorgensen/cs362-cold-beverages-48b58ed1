@@ -7,6 +7,7 @@ class WaterDispenser
   end
 
   def dispense(vessel)
+    vessel.fill if (vessel.empty?)
     reservoir.drain(vessel.volume)
   end
 
