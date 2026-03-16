@@ -2,7 +2,7 @@ class Freezer
 
   ROOM_TEMPERATURE = 70
 
-  attr_reader :capacity, :temperature
+  attr_reader :capacity, :temperature, :power, :contents
 
   def initialize(capacity = 100)
     @capacity = capacity
@@ -29,6 +29,10 @@ class Freezer
 
   def set_level(level)
     @temperature = ROOM_TEMPERATURE - level * 10
+  end
+
+  def get_room_temperature
+    ROOM_TEMPERATURE
   end
 
 end
